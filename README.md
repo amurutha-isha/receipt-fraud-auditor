@@ -27,3 +27,11 @@ An end-to-end, privacy-preserving AI auditing pipeline that detects duplicate ex
 │ Stage 4: Deterministic Policy & Math    │ ──► Reconciles tax-inclusive/exclusive totals,
 │          Guardrail Engine               │     GSTIN regex (>₹2,500), & restricted items
 └─────────────────────────────────────────┘
+
+## Live Dashboard Demo
+
+### 1. Arithmetic Tampering & Self-Correction Guardrail
+![Tampered Total Catch](assets/tampered_audit.png)
+
+### 2. Real-World Handheld Photo Audit (Edge Case Routing)
+![Real-World Receipt Photo Audit](assets/real_photo_audit.png)
