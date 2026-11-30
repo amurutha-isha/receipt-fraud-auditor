@@ -1,0 +1,7 @@
+opencv-python-headless
+imagehash
+pillow
+pydantic
+openai
+streamlit
+pandas
